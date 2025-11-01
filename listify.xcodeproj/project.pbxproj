@@ -6,6 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		25EABB822EB4F7040021195B /* Auth in Frameworks */ = {isa = PBXBuildFile; productRef = 25EABB812EB4F7040021195B /* Auth */; };
+		25EABB842EB4F7040021195B /* Functions in Frameworks */ = {isa = PBXBuildFile; productRef = 25EABB832EB4F7040021195B /* Functions */; };
+		25EABB862EB4F7040021195B /* PostgREST in Frameworks */ = {isa = PBXBuildFile; productRef = 25EABB852EB4F7040021195B /* PostgREST */; };
+		25EABB882EB4F7040021195B /* Storage in Frameworks */ = {isa = PBXBuildFile; productRef = 25EABB872EB4F7040021195B /* Storage */; };
+		25EABB8A2EB4F7040021195B /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 25EABB892EB4F7040021195B /* Supabase */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		25EABB072EB4D16F0021195B /* listify.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = listify.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +31,11 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				25EABB8A2EB4F7040021195B /* Supabase in Frameworks */,
+				25EABB882EB4F7040021195B /* Storage in Frameworks */,
+				25EABB862EB4F7040021195B /* PostgREST in Frameworks */,
+				25EABB842EB4F7040021195B /* Functions in Frameworks */,
+				25EABB822EB4F7040021195B /* Auth in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +78,11 @@
 			);
 			name = listify;
 			packageProductDependencies = (
+				25EABB812EB4F7040021195B /* Auth */,
+				25EABB832EB4F7040021195B /* Functions */,
+				25EABB852EB4F7040021195B /* PostgREST */,
+				25EABB872EB4F7040021195B /* Storage */,
+				25EABB892EB4F7040021195B /* Supabase */,
 			);
 			productName = listify;
 			productReference = 25EABB072EB4D16F0021195B /* listify.app */;
@@ -94,6 +112,9 @@
 			);
 			mainGroup = 25EABAFE2EB4D16F0021195B;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				25EABB802EB4F6D80021195B /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 25EABB082EB4D16F0021195B /* Products */;
 			projectDirPath = "";
@@ -328,6 +349,45 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		25EABB802EB4F6D80021195B /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		25EABB812EB4F7040021195B /* Auth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 25EABB802EB4F6D80021195B /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Auth;
+		};
+		25EABB832EB4F7040021195B /* Functions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 25EABB802EB4F6D80021195B /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Functions;
+		};
+		25EABB852EB4F7040021195B /* PostgREST */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 25EABB802EB4F6D80021195B /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = PostgREST;
+		};
+		25EABB872EB4F7040021195B /* Storage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 25EABB802EB4F6D80021195B /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Storage;
+		};
+		25EABB892EB4F7040021195B /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 25EABB802EB4F6D80021195B /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 25EABAFF2EB4D16F0021195B /* Project object */;
 }
